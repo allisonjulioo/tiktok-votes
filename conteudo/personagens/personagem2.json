@@ -1,0 +1,22 @@
+{
+  "model": "personagem2.glb",
+  "face": {
+    "eyeR": [-0.18, 0.344], "eyeL": [0.178, 0.344], "eyeRadius": [0.09, 0.09],
+    "irisR": [-0.152, 0.335], "irisL": [0.155, 0.335], "irisRadius": 0.057,
+    "oldR": [-0.174, 0.344], "oldL": [0.187, 0.344], "oldRadius": [0.095, 0.112],
+    "browR": [-0.183, 0.49], "browL": [0.21, 0.49], "browInnerR": [-0.1, 0.48], "browInnerL": [0.13, 0.48],
+    "cornerR": [-0.209, 0.143], "cornerL": [0.198, 0.143], "cheekR": [-0.22, 0.22], "cheekL": [0.21, 0.22],
+    "jaw": { "hinge": [-0.02, 0.17, 0], "top": 0.115, "full": 0.09, "curve": 1.07, "chin": [-0.02, 0.03], "width": [0.3, 0.17] },
+    "mouth": { "center": [-0.005, 0.1], "halfWidth": 0.2, "curve": 1.07 },
+    "skin": "#f3a675",
+    "sclera": "#efddcd"
+  },
+  "body": {
+    "hips": [-0.02, -0.72], "head": [-0.02, 0, 0.02], "neck": [-0.03, 0.05],
+    "legs": [[-0.17, -0.74], [0.13, -0.74]],
+    "arms": [
+      { "side": -1, "clavicle": [-0.1, -0.1], "shoulder": [-0.4, -0.17], "hand": [-0.56, -0.66] },
+      { "side": 1, "clavicle": [0.06, -0.1], "shoulder": [0.36, -0.17], "hand": [0.54, -0.66], "forearmRadius": 0.128, "handRadius": 0.165 }
+    ]
+  }
+}

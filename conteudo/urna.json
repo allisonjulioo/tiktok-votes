@@ -1,0 +1,6 @@
+{
+  "candidates": [
+    { "number": 13, "color": "#c62828", "gift": "Rose", "giftLabel": "Rosa vermelha", "giftIcon": "icones/rosa-vermelha.svg", "character": "personagens/personagem1.json" },
+    { "number": 22, "color": "#1e4fa3", "gift": "White Rose", "giftLabel": "Rosa branca", "giftIcon": "icones/rosa-branca.svg", "character": "personagens/personagem2.json" }
+  ]
+}

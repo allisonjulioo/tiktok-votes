@@ -1,0 +1,37 @@
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+#tela {
+  position: absolute; left: 50%; top: 50%; width: 1080px; height: var(--altura, 1920px);
+  transform: translate(-50%, -50%) scale(var(--escala, 1));
+  font-family: 'Arial Black', Arial, sans-serif; font-weight: 900; color: #fff;
+}
+#tela canvas { position: absolute; inset: 0; width: 1080px; height: var(--altura, 1920px); }
+#tela .confetes { pointer-events: none; }
+.painel { position: absolute; left: 0; width: 1080px; height: var(--painel-altura, 870px); z-index: 1; }
+.painel.cima { top: 0; }
+.painel.baixo { top: calc(var(--painel-altura, 870px) + 180px); }
+.numero {
+  position: absolute; left: 40px; top: 36px; padding: 0 34px; border-radius: 28px;
+  background: #fff; font-size: 140px; line-height: 1.15; touch-action: manipulation; user-select: none;
+}
+.votos {
+  position: absolute; right: 44px; top: 40px; text-align: right; font-size: 96px; line-height: 1;
+  text-shadow: 0 5px 0 rgba(0, 0, 0, 0.25); transition: transform 0.15s;
+}
+.votos span { display: block; margin-top: 8px; font-size: 38px; }
+.votos.subiu { transform: scale(1.18); }
+.votante {
+  position: absolute; left: 50%; bottom: 28px; max-width: 900px; padding: 6px 32px; border-radius: 22px;
+  background: #fff; font-size: 56px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transform: translateX(-50%); display: none;
+}
+.votante.visivel { display: block; animation: votante-entra 0.15s ease-out; }
+@keyframes votante-entra { from { transform: translateX(-50%) scale(0.8); } to { transform: translateX(-50%) scale(1); } }
+#legenda {
+  position: absolute; left: 0; top: var(--painel-altura, 870px); width: 1080px; height: 180px; background: #fff; color: #111;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px;
+}
+#legenda .presentes {
+  display: grid; grid-template-columns: 64px auto auto auto; gap: 14px 22px; align-items: center; white-space: nowrap;
+  font-family: Arial, sans-serif; font-weight: 700; font-size: 42px;
+}
+#legenda .presentes img { width: 64px; height: 64px; }

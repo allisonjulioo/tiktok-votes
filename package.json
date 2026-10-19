@@ -1,0 +1,27 @@
+{
+  "name": "urna",
+  "version": "1.0.0",
+  "description": "Votação ao vivo para lives do TikTok com dois personagens 3D: cada rosa vermelha vale 1 voto no 13 e cada rosa branca vale 1 voto no 22.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "bin": {
+    "urna": "bin/urna.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "conteudo"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/urna.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.5.0",
+    "ws": "^8.22.0"
+  }
+}

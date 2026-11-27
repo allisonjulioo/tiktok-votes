@@ -2,6 +2,12 @@
 
 Votação ao vivo para lives do TikTok. A tela (1080 × 1920) mostra dois personagens 3D, cada um com um número e um presente do TikTok. Cada unidade do presente enviada vale 1 voto para o número dele: por padrão, rosa vermelha para o 13 e rosa branca para o 22. A cada voto recebido o personagem comemora e o painel dele recebe confetes.
 
+
+
+https://github.com/user-attachments/assets/5cfadf37-54a1-4b40-adb2-5807b5a9a152
+
+
+
 ## Requisitos
 
 Node.js 20 ou mais novo.
